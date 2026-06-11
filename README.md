@@ -58,3 +58,4 @@ npm run dev
 - BOT_TOKEN: 8538458816:AAHZvubZq1julRucuXUKog52cDxZQPwYGMo
 - CHAT_ID: 6727184943
 # fatikoo-zikoo
+# fatikoo-zikoo
