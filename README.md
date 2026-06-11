@@ -57,3 +57,4 @@ npm run dev
 Отзывы отправляются через Telegram Bot API с использованием:
 - BOT_TOKEN: 8538458816:AAHZvubZq1julRucuXUKog52cDxZQPwYGMo
 - CHAT_ID: 6727184943
+# fatikoo-zikoo
